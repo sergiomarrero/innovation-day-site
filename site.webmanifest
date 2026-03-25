@@ -1,9 +1,9 @@
 {
-  "name": "Innovation Day — NYC Childcare Workforce",
+  "name": "Innovation Day — Childcare Workforce",
   "short_name": "Innovation Day",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0b0b0c",
-  "theme_color": "#0b0b0c",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
   "icons": []
 }
